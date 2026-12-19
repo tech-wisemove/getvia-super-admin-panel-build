@@ -1,0 +1,1 @@
+import{t as e}from"./react-vendor-6axLQ-rI.js";import{d as t,i as n}from"./router-Dc_CTdle.js";var r=e();function i(){let{businessId:e,stepId:i}=t();return(0,r.jsx)(n,{to:`/create-business/${e}/${i}`,replace:!0})}export{i as CreateBusinessListingRedirect};
