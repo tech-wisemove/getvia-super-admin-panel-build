@@ -1,0 +1,1 @@
+var e={logo:1,cover:16/9,offers:4/3,core:3/4,products:3/4,gallery:3/4,homeHero:1,category:1,eventBanner:16/9,offerAd:16/9,homeConnect:16/9};export{e as t};
